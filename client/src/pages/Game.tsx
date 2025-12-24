@@ -86,8 +86,8 @@ export default function Game() {
       <div className="min-h-screen flex flex-col items-center justify-center bg-amber-50 p-6 text-center">
         <h2 className="text-2xl font-bold text-red-600 mb-4">Kitchen's Closed!</h2>
         <p className="text-stone-600 mb-6">Could not load the menu. Please check the backend connection.</p>
-        <Link href="/">
-          <a className="bg-primary text-white px-6 py-3 rounded-xl font-display hover:bg-primary/90">Back Home</a>
+        <Link href="/" className="inline-block bg-primary text-white px-6 py-3 rounded-xl font-display hover:bg-primary/90">
+          Back Home
         </Link>
       </div>
     );
@@ -98,10 +98,8 @@ export default function Game() {
       
       {/* Header / Nav (Mobile only mostly) */}
       <div className="md:hidden p-4 flex justify-between items-center bg-white/50 backdrop-blur-sm border-b border-orange-100 sticky top-0 z-20">
-        <Link href="/">
-          <a className="p-2 bg-white rounded-full shadow-sm hover:bg-gray-50 border border-gray-200">
-            <ArrowLeft className="w-5 h-5 text-gray-600" />
-          </a>
+        <Link href="/" className="p-2 bg-white rounded-full shadow-sm hover:bg-gray-50 border border-gray-200">
+          <ArrowLeft className="w-5 h-5 text-gray-600" />
         </Link>
         <div className="font-display text-xl text-primary">Level {currentIndex + 1}</div>
         <div className="w-9" /> {/* Spacer */}
@@ -111,11 +109,9 @@ export default function Game() {
       <div className="flex-1 p-6 md:p-12 flex flex-col justify-center relative z-10 order-2 md:order-1">
         
         {/* Desktop Back Button */}
-        <Link href="/">
-          <a className="hidden md:inline-flex items-center gap-2 text-stone-500 hover:text-primary mb-12 font-bold transition-colors absolute top-8 left-8">
-            <ArrowLeft className="w-5 h-5" />
-            Quit Game
-          </a>
+        <Link href="/" className="hidden md:inline-flex items-center gap-2 text-stone-500 hover:text-primary mb-12 font-bold transition-colors absolute top-8 left-8">
+          <ArrowLeft className="w-5 h-5" />
+          Quit Game
         </Link>
 
         <div className="max-w-xl mx-auto w-full">
