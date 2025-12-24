@@ -1,0 +1,134 @@
+Project Concept: RoastyToasty 🍲🎬
+
+Idea:
+A quirky, interactive game where a famous Indian/Bollywood-style food is described through dialogues, movie plots, or actor/actress hints. The user guesses the food. Once guessed (or after failing), the food is revealed in a dramatic, spicy way—and it roasts the player in true Bollywood sass.
+
+Vibe:
+
+Looks like a real, delicious food plate.
+
+Vibrant, colorful, playful.
+
+Cartoonish Bollywood flair—think dialogues flying like speech bubbles.
+
+Hover effects, “steam animations” on dishes, little twinkling spices.
+
+Subtle sound effects: sizzling, drum beats, Bollywood “dhak-dhak” sounds.
+
+UI / UX Layout
+
+Landing Screen:
+
+Full-screen “plate” background (top-down view, like you’re seeing a thali).
+
+A giant title in dripping ketchup font: “RoastyToasty”.
+
+Big button: “Start Guessing!”.
+
+Game Screen:
+Left side:
+
+Text box with the clue:
+
+Example: “This superstar masala is so buttery, even Shahrukh would slide in it like in DDLJ.”
+
+Can include a mini GIF of a filmi scene silhouette (optional).
+
+Input box for user guess.
+
+Submit button styled as a mini dosa or idli.
+
+Right side:
+
+Interactive food plate visual.
+
+When the user guesses wrong → small animated ‘roast bubble’ pops up from food:
+
+“Arre bhai, even Gabbar wouldn’t eat this with your taste!”
+
+When correct → dish sparkles, a Bollywood confetti animation, dramatic drumroll, and a tiny recipe tip or fun fact about the food.
+
+Animations / Micro-interactions:
+
+Steam rising from the plate (CSS keyframes).
+
+Food jiggles when wrong guess (JS + CSS transform).
+
+Dialogue bubbles appear dynamically with Bollywood-style fonts.
+
+Background music: subtle filmi sitar or tabla beats.
+
+Food Reveal:
+
+Food appears in 3D-ish pop-up style (shadow, highlight).
+
+Roast text rotates, shrinks, and flies off like a dialogue bubble.
+
+Mini-fireworks or masala sprinkling animation.
+
+Footer:
+
+“Want another roast? Click here!”
+
+Social sharing option: “Share your foodie shame with friends”
+
+Game Flow (JS)
+
+Array of food items with Bollywood clues & roast lines:
+
+const foods = [
+  {
+    name: "Butter Chicken",
+    clue: "Even Shahrukh would slide into this like Raj in *DDLJ*… creamy and dramatic!",
+    roast: "Are you kidding me? You can’t handle the butter, bhai!"
+  },
+  {
+    name: "Gulab Jamun",
+    clue: "This soft, round superstar melts hearts faster than Kajol in *Kuch Kuch Hota Hai*!",
+    roast: "Bro, did you even taste sweetness in your life?"
+  },
+  // Add 20+ more for full Bollywood masala vibes
+];
+
+
+On submit:
+
+Compare input (case-insensitive).
+
+If correct → trigger success animation + reveal dish.
+
+If wrong → trigger roast animation + shake food plate.
+
+Optional randomization: shuffle foods each round.
+
+Visuals / Styling (CSS)
+
+Plate background: radial gradient cream + shadow to look like ceramic.
+
+Food items: use PNGs with transparent backgrounds or CSS-created shapes.
+
+Fonts: Bollywood-style fun fonts (Google Fonts: Luckiest Guy, Bangers).
+
+Colors: warm food palette: yellow, orange, red, brown, cream.
+
+Animations:
+
+@keyframes steam → food steam rise.
+
+@keyframes jiggle → wrong guess shake.
+
+@keyframes sparkle → correct guess celebration.
+
+Bonus Fun Touches
+
+Hovering over food shows mini spoilers: “This one’s spicy!”
+
+Wrong guesses unlock mini Bollywood GIF reactions.
+
+Confetti and particle effects shaped like mini spices.
+
+Fun sound effects for correct/wrong guesses: sizzle, drumroll, Bollywood dialogue “Aye!”.
+
+If you want, I can literally code the first full HTML+CSS+JS template for RoastyToasty with one or two sample foods, including animations, hover effects, and roast dialogue popups—ready to deploy—so you just drop it in and it works.
+
+Do you want me to do that next?
